@@ -2,6 +2,8 @@
 
 세미 오토매틱 오보에로 가온 도(C4)부터 C6까지 25개 음을 연습하는 한국어 모바일 웹앱입니다. 기본 운지 25개와 대체 운지 8개를 제공합니다.
 
+[웹앱 열기](https://oboe-edu-app.vercel.app/)
+
 [휴대폰 화면](docs/mobile.png) · [반홀 확대](docs/half.png) · [PC 화면](docs/desktop.png)
 
 ## 바로 열기
