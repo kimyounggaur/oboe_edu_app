@@ -1,0 +1,40 @@
+import type { Fingering } from '../model/types';
+
+/** 운지 33개(25음의 기본 운지와 다른 운지 8개). 확정한 3D 자료(운지 확인표 v0.2)에서 뽑은 것이라 손으로 고치지 않는다. tools/make_data.py 가 만든다 */
+export const FINGERINGS = {
+  C4: { pitch: 'C4', name: 'C4', midi: 60, on: ['lh1', 'lh2', 'lh3', 'lowC', 'rh1', 'rh2', 'rh3'], half: false, way: '', spots: ['pinkyR'] },
+  Cs4: { pitch: 'Cs4', name: 'C♯4', midi: 61, on: ['lh1', 'lh2', 'lh3', 'lowCs', 'rh1', 'rh2', 'rh3'], half: false, way: '', spots: ['pinkyR'] },
+  D4: { pitch: 'D4', name: 'D4', midi: 62, on: ['lh1', 'lh2', 'lh3', 'rh1', 'rh2', 'rh3'], half: false, way: '', spots: [] },
+  Eb4: { pitch: 'Eb4', name: 'E♭4', midi: 63, on: ['lh1', 'lh2', 'lh3', 'ebR', 'rh1', 'rh2', 'rh3'], half: false, way: '', spots: ['pinkyR'] },
+  Eb4_alt1: { pitch: 'Eb4', name: 'E♭4', midi: 63, on: ['lh1', 'ebL', 'lh2', 'lh3', 'rh1', 'rh2', 'rh3'], half: false, way: '왼손 미♭ 키', spots: ['pinkyL'] },
+  E4: { pitch: 'E4', name: 'E4', midi: 64, on: ['lh1', 'lh2', 'lh3', 'rh1', 'rh2'], half: false, way: '', spots: [] },
+  F4: { pitch: 'F4', name: 'F4', midi: 65, on: ['lh1', 'lh2', 'lh3', 'fR', 'rh1', 'rh2'], half: false, way: '', spots: ['fR'] },
+  F4_alt1: { pitch: 'F4', name: 'F4', midi: 65, on: ['lh1', 'fL', 'lh2', 'lh3', 'rh1', 'rh2'], half: false, way: '왼손 파 키', spots: ['pinkyL'] },
+  F4_alt2: { pitch: 'F4', name: 'F4', midi: 65, on: ['lh1', 'lh2', 'lh3', 'rh1', 'rh3'], half: false, way: '포크 파', spots: [] },
+  Fs4: { pitch: 'Fs4', name: 'F♯4', midi: 66, on: ['lh1', 'lh2', 'lh3', 'rh1'], half: false, way: '', spots: [] },
+  G4: { pitch: 'G4', name: 'G4', midi: 67, on: ['lh1', 'lh2', 'lh3'], half: false, way: '', spots: [] },
+  Gs4: { pitch: 'Gs4', name: 'G♯4', midi: 68, on: ['lh1', 'gsL', 'lh2', 'lh3'], half: false, way: '', spots: ['pinkyL'] },
+  Gs4_alt1: { pitch: 'Gs4', name: 'G♯4', midi: 68, on: ['lh1', 'lh2', 'lh3', 'gsR'], half: false, way: '오른손 솔♯ 키', spots: ['gsR'] },
+  A4: { pitch: 'A4', name: 'A4', midi: 69, on: ['lh1', 'lh2'], half: false, way: '', spots: [] },
+  Bb4: { pitch: 'Bb4', name: 'B♭4', midi: 70, on: ['lh1', 'lh2', 'rh1'], half: false, way: '', spots: [] },
+  B4: { pitch: 'B4', name: 'B4', midi: 71, on: ['lh1'], half: false, way: '', spots: [] },
+  C5: { pitch: 'C5', name: 'C5', midi: 72, on: ['lh1', 'rh1'], half: false, way: '', spots: [] },
+  Cs5: { pitch: 'Cs5', name: 'C♯5', midi: 73, on: ['lh1', 'lh2', 'lh3', 'lowCs', 'rh1', 'rh2', 'rh3'], half: true, way: '', spots: ['half', 'pinkyR'] },
+  D5: { pitch: 'D5', name: 'D5', midi: 74, on: ['lh1', 'lh2', 'lh3', 'rh1', 'rh2', 'rh3'], half: true, way: '', spots: ['half'] },
+  Eb5: { pitch: 'Eb5', name: 'E♭5', midi: 75, on: ['lh1', 'lh2', 'lh3', 'ebR', 'rh1', 'rh2', 'rh3'], half: true, way: '', spots: ['half', 'pinkyR'] },
+  Eb5_alt1: { pitch: 'Eb5', name: 'E♭5', midi: 75, on: ['lh1', 'ebL', 'lh2', 'lh3', 'rh1', 'rh2', 'rh3'], half: true, way: '왼손 미♭ 키', spots: ['pinkyL', 'half'] },
+  E5: { pitch: 'E5', name: 'E5', midi: 76, on: ['lh1', 'lh2', 'lh3', 'oct1', 'rh1', 'rh2'], half: false, way: '', spots: ['oct1'] },
+  F5: { pitch: 'F5', name: 'F5', midi: 77, on: ['lh1', 'lh2', 'lh3', 'oct1', 'fR', 'rh1', 'rh2'], half: false, way: '', spots: ['oct1', 'fR'] },
+  F5_alt1: { pitch: 'F5', name: 'F5', midi: 77, on: ['lh1', 'fL', 'lh2', 'lh3', 'oct1', 'rh1', 'rh2'], half: false, way: '왼손 파 키', spots: ['pinkyL', 'oct1'] },
+  F5_alt2: { pitch: 'F5', name: 'F5', midi: 77, on: ['lh1', 'lh2', 'lh3', 'oct1', 'rh1', 'rh3'], half: false, way: '포크 파', spots: ['oct1'] },
+  Fs5: { pitch: 'Fs5', name: 'F♯5', midi: 78, on: ['lh1', 'lh2', 'lh3', 'oct1', 'rh1'], half: false, way: '', spots: ['oct1'] },
+  G5: { pitch: 'G5', name: 'G5', midi: 79, on: ['lh1', 'lh2', 'lh3', 'oct1'], half: false, way: '', spots: ['oct1'] },
+  Gs5: { pitch: 'Gs5', name: 'G♯5', midi: 80, on: ['lh1', 'gsL', 'lh2', 'lh3', 'oct1'], half: false, way: '', spots: ['pinkyL', 'oct1'] },
+  Gs5_alt1: { pitch: 'Gs5', name: 'G♯5', midi: 80, on: ['lh1', 'lh2', 'lh3', 'oct1', 'gsR'], half: false, way: '오른손 솔♯ 키', spots: ['gsR', 'oct1'] },
+  A5: { pitch: 'A5', name: 'A5', midi: 81, on: ['lh1', 'lh2', 'oct2'], half: false, way: '', spots: ['oct2'] },
+  Bb5: { pitch: 'Bb5', name: 'B♭5', midi: 82, on: ['lh1', 'lh2', 'oct2', 'rh1'], half: false, way: '', spots: ['oct2'] },
+  B5: { pitch: 'B5', name: 'B5', midi: 83, on: ['lh1', 'oct2'], half: false, way: '', spots: ['oct2'] },
+  C6: { pitch: 'C6', name: 'C6', midi: 84, on: ['lh1', 'oct2', 'rh1'], half: false, way: '', spots: ['oct2'] },
+} as const satisfies Record<string, Fingering>;
+
+export type FingeringId = keyof typeof FINGERINGS;

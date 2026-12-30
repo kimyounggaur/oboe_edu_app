@@ -1,0 +1,1730 @@
+{
+ "schemaVersion": 2,
+ "profileId": "oboe-conservatoire-semi",
+ "revision": "0.2.0",
+ "status": "draft",
+ "instrument": "오보에(콘서바토리식, 세미 오토매틱 옥타브)",
+ "range": {
+  "lowMidi": 58,
+  "highMidi": 93
+ },
+ "fingers": "LT 왼손 엄지, L2~L5 왼손 검지~새끼, R2~R5 오른손 검지~새끼",
+ "oct3Fallback": "oct1",
+ "keys": [
+  {
+   "id": "lh1",
+   "finger": "L2",
+   "ko": "검지 자리(반 구멍 판)",
+   "yamaha": "●",
+   "label": ""
+  },
+  {
+   "id": "lh2",
+   "finger": "L3",
+   "ko": "중지 자리",
+   "yamaha": "●",
+   "label": ""
+  },
+  {
+   "id": "lh3",
+   "finger": "L4",
+   "ko": "약지 자리",
+   "yamaha": "●",
+   "label": ""
+  },
+  {
+   "id": "rh1",
+   "finger": "R2",
+   "ko": "검지 자리",
+   "yamaha": "●",
+   "label": ""
+  },
+  {
+   "id": "rh2",
+   "finger": "R3",
+   "ko": "중지 자리",
+   "yamaha": "●",
+   "label": ""
+  },
+  {
+   "id": "rh3",
+   "finger": "R4",
+   "ko": "약지 자리",
+   "yamaha": "●",
+   "label": ""
+  },
+  {
+   "id": "oct3",
+   "finger": "LT",
+   "ko": "제3 옥타브 키",
+   "yamaha": "83",
+   "label": "8³"
+  },
+  {
+   "id": "oct1",
+   "finger": "LT",
+   "ko": "제1 옥타브 키",
+   "yamaha": "81",
+   "label": "8¹"
+  },
+  {
+   "id": "oct2",
+   "finger": "L2",
+   "ko": "제2 옥타브 키",
+   "yamaha": "82",
+   "label": "8²"
+  },
+  {
+   "id": "sp",
+   "finger": "L2",
+   "ko": "스파츄라 키(시 트릴)",
+   "yamaha": "Sp.",
+   "label": "Sp"
+  },
+  {
+   "id": "tr2",
+   "finger": "L3",
+   "ko": "레 트릴 키",
+   "yamaha": "Tr.2",
+   "label": "Tr2"
+  },
+  {
+   "id": "tr1",
+   "finger": "L4",
+   "ko": "도♯ 트릴 키",
+   "yamaha": "Tr.1",
+   "label": "Tr1"
+  },
+  {
+   "id": "gsL",
+   "finger": "L5",
+   "ko": "솔♯ 키",
+   "yamaha": "G",
+   "label": "G♯"
+  },
+  {
+   "id": "ebL",
+   "finger": "L5",
+   "ko": "왼손 미♭ 키",
+   "yamaha": "E+",
+   "label": "E♭"
+  },
+  {
+   "id": "fL",
+   "finger": "L5",
+   "ko": "왼손 파 키",
+   "yamaha": "F+",
+   "label": "F"
+  },
+  {
+   "id": "lowB",
+   "finger": "L5",
+   "ko": "낮은 시 키",
+   "yamaha": "B",
+   "label": "B"
+  },
+  {
+   "id": "lowBb",
+   "finger": "L5",
+   "ko": "낮은 시♭ 키",
+   "yamaha": "B♭",
+   "label": "B♭"
+  },
+  {
+   "id": "aTr",
+   "finger": "R2",
+   "ko": "라 트릴 키",
+   "yamaha": "G3",
+   "label": "A"
+  },
+  {
+   "id": "gsR",
+   "finger": "R2",
+   "ko": "오른손 솔♯ 키",
+   "yamaha": "G+",
+   "label": "G♯"
+  },
+  {
+   "id": "tr3",
+   "finger": "R3",
+   "ko": "레 트릴 키",
+   "yamaha": "Tr.3",
+   "label": "Tr3"
+  },
+  {
+   "id": "fR",
+   "finger": "R4",
+   "ko": "파 키",
+   "yamaha": "F",
+   "label": "F"
+  },
+  {
+   "id": "banana",
+   "finger": "R4",
+   "ko": "도 보조 키(바나나 키)",
+   "yamaha": "C+",
+   "label": "C"
+  },
+  {
+   "id": "lowC",
+   "finger": "R5",
+   "ko": "낮은 도 키",
+   "yamaha": "C",
+   "label": "C"
+  },
+  {
+   "id": "lowCs",
+   "finger": "R5",
+   "ko": "낮은 도♯ 키",
+   "yamaha": "C♯",
+   "label": "C♯"
+  },
+  {
+   "id": "ebR",
+   "finger": "R5",
+   "ko": "미♭ 키",
+   "yamaha": "E",
+   "label": "E♭"
+  }
+ ],
+ "decisions": [
+  {
+   "id": "Eb6",
+   "lh1": "half",
+   "note": [
+    "설명서는 검지를",
+    "완전히 뗌"
+   ],
+   "date": "2026-12-25",
+   "by": "사용자",
+   "why": "야마하 웹 그림과 WFG가 반 구멍. 설명서는 왼손 검지를 완전히 뗌"
+  },
+  {
+   "id": "Eb6_alt1",
+   "lh1": "half",
+   "date": "2026-12-25",
+   "by": "사용자",
+   "why": "야마하 웹 그림과 WFG가 반 구멍. 설명서는 왼손 검지를 완전히 뗌"
+  }
+ ],
+ "notes": [
+  {
+   "id": "Bb3",
+   "note": "Bb3",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "시♭3",
+   "pitch": "B♭3",
+   "midi": 58,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "lowBb",
+    "lowC"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Bb3"
+  },
+  {
+   "id": "B3",
+   "note": "B3",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "시3",
+   "pitch": "B3",
+   "midi": 59,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "lowB",
+    "lowC"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/B3"
+  },
+  {
+   "id": "C4",
+   "note": "C4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "도4",
+   "pitch": "C4",
+   "midi": 60,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "lowC"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/C4"
+  },
+  {
+   "id": "C4_tr1",
+   "note": "C4",
+   "kind": "trill",
+   "name": "도–레♭ 트릴",
+   "kor": "도4",
+   "pitch": "C4",
+   "midi": 60,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "banana"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/C4_tr1"
+  },
+  {
+   "id": "Cs4",
+   "note": "Cs4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "도♯4",
+   "pitch": "C♯4",
+   "midi": 61,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "lowCs"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Cs4"
+  },
+  {
+   "id": "D4",
+   "note": "D4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "레4",
+   "pitch": "D4",
+   "midi": 62,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/D4"
+  },
+  {
+   "id": "Eb4",
+   "note": "Eb4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "미♭4",
+   "pitch": "E♭4",
+   "midi": 63,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "ebR"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Eb4"
+  },
+  {
+   "id": "Eb4_alt1",
+   "note": "Eb4",
+   "kind": "alt",
+   "name": "왼손 미♭ 키",
+   "kor": "미♭4",
+   "pitch": "E♭4",
+   "midi": 63,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "ebL"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "alt/Eb4_alt1"
+  },
+  {
+   "id": "E4",
+   "note": "E4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "미4",
+   "pitch": "E4",
+   "midi": 64,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/E4"
+  },
+  {
+   "id": "F4",
+   "note": "F4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "파4",
+   "pitch": "F4",
+   "midi": 65,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "fR"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/F4"
+  },
+  {
+   "id": "F4_alt1",
+   "note": "F4",
+   "kind": "alt",
+   "name": "왼손 파 키",
+   "kor": "파4",
+   "pitch": "F4",
+   "midi": 65,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "fL"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "alt/F4_alt1"
+  },
+  {
+   "id": "F4_alt2",
+   "note": "F4",
+   "kind": "alt",
+   "name": "포크 파",
+   "kor": "파4",
+   "pitch": "F4",
+   "midi": 65,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh3"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "alt/F4_alt2"
+  },
+  {
+   "id": "Fs4",
+   "note": "Fs4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "파♯4",
+   "pitch": "F♯4",
+   "midi": 66,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Fs4"
+  },
+  {
+   "id": "G4",
+   "note": "G4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "솔4",
+   "pitch": "G4",
+   "midi": 67,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/G4"
+  },
+  {
+   "id": "Gs4",
+   "note": "Gs4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "솔♯4",
+   "pitch": "G♯4",
+   "midi": 68,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "gsL"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Gs4"
+  },
+  {
+   "id": "Gs4_alt1",
+   "note": "Gs4",
+   "kind": "alt",
+   "name": "오른손 솔♯ 키",
+   "kor": "솔♯4",
+   "pitch": "G♯4",
+   "midi": 68,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "gsR"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "alt/Gs4_alt1"
+  },
+  {
+   "id": "Gs4_tr1",
+   "note": "Gs4",
+   "kind": "trill",
+   "name": "솔♯–라 트릴",
+   "kor": "솔♯4",
+   "pitch": "G♯4",
+   "midi": 68,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "aTr"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/Gs4_tr1"
+  },
+  {
+   "id": "A4",
+   "note": "A4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "라4",
+   "pitch": "A4",
+   "midi": 69,
+   "lh1": "closed",
+   "closed": [
+    "lh2"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/A4"
+  },
+  {
+   "id": "Bb4",
+   "note": "Bb4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "시♭4",
+   "pitch": "B♭4",
+   "midi": 70,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "rh1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Bb4"
+  },
+  {
+   "id": "Bb4_tr1",
+   "note": "Bb4",
+   "kind": "trill",
+   "name": "시♭–시 트릴",
+   "kor": "시♭4",
+   "pitch": "B♭4",
+   "midi": 70,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "rh1",
+    "sp"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/Bb4_tr1"
+  },
+  {
+   "id": "Bb4_tr2",
+   "note": "Bb4",
+   "kind": "trill",
+   "name": "라♭–시♭ 트릴",
+   "kor": "시♭4",
+   "pitch": "B♭4",
+   "midi": 70,
+   "lh1": "closed",
+   "closed": [
+    "lh3",
+    "gsL"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/Bb4_tr2"
+  },
+  {
+   "id": "B4",
+   "note": "B4",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "시4",
+   "pitch": "B4",
+   "midi": 71,
+   "lh1": "closed",
+   "closed": [],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/B4"
+  },
+  {
+   "id": "B4_tr1",
+   "note": "B4",
+   "kind": "trill",
+   "name": "라♯–시 트릴",
+   "kor": "시4",
+   "pitch": "B4",
+   "midi": 71,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "gsL"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "다름",
+   "file": "trill/B4_tr1"
+  },
+  {
+   "id": "C5",
+   "note": "C5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "도5",
+   "pitch": "C5",
+   "midi": 72,
+   "lh1": "closed",
+   "closed": [
+    "rh1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/C5"
+  },
+  {
+   "id": "Cs5",
+   "note": "Cs5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "도♯5",
+   "pitch": "C♯5",
+   "midi": 73,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "lowCs"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Cs5"
+  },
+  {
+   "id": "Cs5_tr1",
+   "note": "Cs5",
+   "kind": "trill",
+   "name": "시–도♯ 트릴",
+   "kor": "도♯5",
+   "pitch": "C♯5",
+   "midi": 73,
+   "lh1": "closed",
+   "closed": [
+    "tr1"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/Cs5_tr1"
+  },
+  {
+   "id": "Cs5_tr2",
+   "note": "Cs5",
+   "kind": "trill",
+   "name": "도–레♭ 트릴",
+   "kor": "도♯5",
+   "pitch": "C♯5",
+   "midi": 73,
+   "lh1": "open",
+   "closed": [
+    "rh1"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/Cs5_tr2"
+  },
+  {
+   "id": "Cs5_tr3",
+   "note": "Cs5",
+   "kind": "trill",
+   "name": "도–레♭ 트릴",
+   "kor": "도♯5",
+   "pitch": "C♯5",
+   "midi": 73,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "tr1"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "다름",
+   "file": "trill/Cs5_tr3"
+  },
+  {
+   "id": "D5",
+   "note": "D5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "레5",
+   "pitch": "D5",
+   "midi": 74,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/D5"
+  },
+  {
+   "id": "D5_tr1",
+   "note": "D5",
+   "kind": "trill",
+   "name": "도–레 트릴",
+   "kor": "레5",
+   "pitch": "D5",
+   "midi": 74,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "tr3"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/D5_tr1"
+  },
+  {
+   "id": "D5_tr2",
+   "note": "D5",
+   "kind": "trill",
+   "name": "도–레 트릴",
+   "kor": "레5",
+   "pitch": "D5",
+   "midi": 74,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "tr2"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/D5_tr2"
+  },
+  {
+   "id": "Eb5",
+   "note": "Eb5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "미♭5",
+   "pitch": "E♭5",
+   "midi": 75,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "ebR"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Eb5"
+  },
+  {
+   "id": "Eb5_alt1",
+   "note": "Eb5",
+   "kind": "alt",
+   "name": "왼손 미♭ 키",
+   "kor": "미♭5",
+   "pitch": "E♭5",
+   "midi": 75,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "rh3",
+    "ebL"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "alt/Eb5_alt1"
+  },
+  {
+   "id": "E5",
+   "note": "E5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "미5",
+   "pitch": "E5",
+   "midi": 76,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/E5"
+  },
+  {
+   "id": "F5",
+   "note": "F5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "파5",
+   "pitch": "F5",
+   "midi": 77,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "fR",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/F5"
+  },
+  {
+   "id": "F5_alt1",
+   "note": "F5",
+   "kind": "alt",
+   "name": "왼손 파 키",
+   "kor": "파5",
+   "pitch": "F5",
+   "midi": 77,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh2",
+    "fL",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "alt/F5_alt1"
+  },
+  {
+   "id": "F5_alt2",
+   "note": "F5",
+   "kind": "alt",
+   "name": "포크 파",
+   "kor": "파5",
+   "pitch": "F5",
+   "midi": 77,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "rh3",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "alt/F5_alt2"
+  },
+  {
+   "id": "Fs5",
+   "note": "Fs5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "파♯5",
+   "pitch": "F♯5",
+   "midi": 78,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Fs5"
+  },
+  {
+   "id": "G5",
+   "note": "G5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "솔5",
+   "pitch": "G5",
+   "midi": 79,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/G5"
+  },
+  {
+   "id": "Gs5",
+   "note": "Gs5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "솔♯5",
+   "pitch": "G♯5",
+   "midi": 80,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "gsL",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Gs5"
+  },
+  {
+   "id": "Gs5_alt1",
+   "note": "Gs5",
+   "kind": "alt",
+   "name": "오른손 솔♯ 키",
+   "kor": "솔♯5",
+   "pitch": "G♯5",
+   "midi": 80,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "gsR",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "alt/Gs5_alt1"
+  },
+  {
+   "id": "Gs5_tr1",
+   "note": "Gs5",
+   "kind": "trill",
+   "name": "솔♯–라 트릴",
+   "kor": "솔♯5",
+   "pitch": "G♯5",
+   "midi": 80,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "lh3",
+    "aTr",
+    "oct1"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/Gs5_tr1"
+  },
+  {
+   "id": "A5",
+   "note": "A5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "라5",
+   "pitch": "A5",
+   "midi": 81,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "oct2"
+   ],
+   "optional": [
+    "oct1"
+   ],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/A5"
+  },
+  {
+   "id": "Bb5",
+   "note": "Bb5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "시♭5",
+   "pitch": "B♭5",
+   "midi": 82,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "rh1",
+    "oct2"
+   ],
+   "optional": [
+    "oct1"
+   ],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Bb5"
+  },
+  {
+   "id": "Bb5_tr1",
+   "note": "Bb5",
+   "kind": "trill",
+   "name": "시♭–시 트릴",
+   "kor": "시♭5",
+   "pitch": "B♭5",
+   "midi": 82,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "rh1",
+    "oct2",
+    "sp"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "다름",
+   "file": "trill/Bb5_tr1"
+  },
+  {
+   "id": "Bb5_tr2",
+   "note": "Bb5",
+   "kind": "trill",
+   "name": "라♭–시♭ 트릴",
+   "kor": "시♭5",
+   "pitch": "B♭5",
+   "midi": 82,
+   "lh1": "closed",
+   "closed": [
+    "lh3",
+    "gsL",
+    "oct2"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "다름",
+   "file": "trill/Bb5_tr2"
+  },
+  {
+   "id": "B5",
+   "note": "B5",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "시5",
+   "pitch": "B5",
+   "midi": 83,
+   "lh1": "closed",
+   "closed": [
+    "oct2"
+   ],
+   "optional": [
+    "oct1"
+   ],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/B5"
+  },
+  {
+   "id": "C6",
+   "note": "C6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "도6",
+   "pitch": "C6",
+   "midi": 84,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "oct2"
+   ],
+   "optional": [
+    "oct1"
+   ],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/C6"
+  },
+  {
+   "id": "Cs6",
+   "note": "Cs6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "도♯6",
+   "pitch": "C♯6",
+   "midi": 85,
+   "lh1": "open",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh1",
+    "lowC"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Cs6"
+  },
+  {
+   "id": "Cs6_tr1",
+   "note": "Cs6",
+   "kind": "trill",
+   "name": "도–레♭ 트릴",
+   "kor": "도♯6",
+   "pitch": "C♯6",
+   "midi": 85,
+   "lh1": "open",
+   "closed": [
+    "rh1",
+    "oct2"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/Cs6_tr1"
+  },
+  {
+   "id": "Cs6_tr2",
+   "note": "Cs6",
+   "kind": "trill",
+   "name": "시–도♯ 트릴",
+   "kor": "도♯6",
+   "pitch": "C♯6",
+   "midi": 85,
+   "lh1": "closed",
+   "closed": [
+    "oct2",
+    "tr1"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "검지만 다름",
+   "file": "trill/Cs6_tr2"
+  },
+  {
+   "id": "D6",
+   "note": "D6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "레6",
+   "pitch": "D6",
+   "midi": 86,
+   "lh1": "open",
+   "closed": [
+    "lh2",
+    "lh3",
+    "lowC"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/D6"
+  },
+  {
+   "id": "D6_tr1",
+   "note": "D6",
+   "kind": "trill",
+   "name": "도–레 트릴",
+   "kor": "레6",
+   "pitch": "D6",
+   "midi": 86,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "oct2",
+    "tr3"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/D6_tr1"
+  },
+  {
+   "id": "D6_tr2",
+   "note": "D6",
+   "kind": "trill",
+   "name": "도–레 트릴",
+   "kor": "레6",
+   "pitch": "D6",
+   "midi": 86,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "oct2",
+    "tr2"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "trill/D6_tr2"
+  },
+  {
+   "id": "Eb6",
+   "note": "Eb6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "미♭6",
+   "pitch": "E♭6",
+   "midi": 87,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh2",
+    "rh3",
+    "lowB"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "검지만 다름",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/Eb6"
+  },
+  {
+   "id": "Eb6_alt1",
+   "note": "Eb6",
+   "kind": "alt",
+   "name": "솔♯ 키와 도 키",
+   "kor": "미♭6",
+   "pitch": "E♭6",
+   "midi": 87,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "gsL",
+    "lowC"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "검지만 다름",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "alt/Eb6_alt1"
+  },
+  {
+   "id": "E6",
+   "note": "E6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "미6",
+   "pitch": "E6",
+   "midi": 88,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh2",
+    "rh3",
+    "ebR",
+    "gsL",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/E6"
+  },
+  {
+   "id": "E6_alt1",
+   "note": "E6",
+   "kind": "alt",
+   "name": "왼손 미♭ 키",
+   "kor": "미6",
+   "pitch": "E6",
+   "midi": 88,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh2",
+    "rh3",
+    "ebL",
+    "gsL",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "alt/E6_alt1"
+  },
+  {
+   "id": "F6",
+   "note": "F6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "파6",
+   "pitch": "F6",
+   "midi": 89,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "rh2",
+    "rh3",
+    "ebR",
+    "gsL",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "three_sources",
+   "manual": "같음",
+   "web": "같음",
+   "wfg": "같음",
+   "file": "basic/F6"
+  },
+  {
+   "id": "F6_alt1",
+   "note": "F6",
+   "kind": "alt",
+   "name": "왼손 미♭ 키",
+   "kor": "파6",
+   "pitch": "F6",
+   "midi": 89,
+   "lh1": "half",
+   "closed": [
+    "lh2",
+    "rh2",
+    "rh3",
+    "ebL",
+    "gsL",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "alt/F6_alt1"
+  },
+  {
+   "id": "Fs6",
+   "note": "Fs6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "파♯6",
+   "pitch": "F♯6",
+   "midi": 90,
+   "lh1": "closed",
+   "closed": [
+    "lh2",
+    "rh1",
+    "lowC",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "같음",
+   "file": "basic/Fs6"
+  },
+  {
+   "id": "Fs6_alt1",
+   "note": "Fs6",
+   "kind": "alt",
+   "name": "솔♯ 키와 미♭ 키",
+   "kor": "파♯6",
+   "pitch": "F♯6",
+   "midi": 90,
+   "lh1": "closed",
+   "closed": [
+    "rh2",
+    "rh3",
+    "ebR",
+    "gsL",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "다름",
+   "wfg": "다름",
+   "file": "alt/Fs6_alt1"
+  },
+  {
+   "id": "G6",
+   "note": "G6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "솔6",
+   "pitch": "G6",
+   "midi": 91,
+   "lh1": "closed",
+   "closed": [
+    "lh3",
+    "rh1",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "없음",
+   "wfg": "같음",
+   "file": "basic/G6"
+  },
+  {
+   "id": "G6_alt1",
+   "note": "G6",
+   "kind": "alt",
+   "name": "두 검지와 솔♯ 키",
+   "kor": "솔6",
+   "pitch": "G6",
+   "midi": 91,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "gsL",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "없음",
+   "wfg": "다름",
+   "file": "alt/G6_alt1"
+  },
+  {
+   "id": "Gs6",
+   "note": "Gs6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "솔♯6",
+   "pitch": "G♯6",
+   "midi": 92,
+   "lh1": "closed",
+   "closed": [
+    "lh3",
+    "rh2",
+    "rh3",
+    "lowB",
+    "lowC",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "없음",
+   "wfg": "다름",
+   "file": "basic/Gs6"
+  },
+  {
+   "id": "Gs6_alt1",
+   "note": "Gs6",
+   "kind": "alt",
+   "name": "두 검지만",
+   "kor": "솔♯6",
+   "pitch": "G♯6",
+   "midi": 92,
+   "lh1": "closed",
+   "closed": [
+    "rh1",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "two_sources",
+   "manual": "같음",
+   "web": "없음",
+   "wfg": "같음",
+   "file": "alt/Gs6_alt1"
+  },
+  {
+   "id": "A6",
+   "note": "A6",
+   "kind": "basic",
+   "name": "기본",
+   "kor": "라6",
+   "pitch": "A6",
+   "midi": 93,
+   "lh1": "half",
+   "closed": [
+    "lh3",
+    "rh3",
+    "ebR",
+    "gsR",
+    "lowB",
+    "oct3"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "없음",
+   "wfg": "다름",
+   "file": "basic/A6"
+  },
+  {
+   "id": "Eb6_manual",
+   "note": "Eb6",
+   "kind": "variant",
+   "name": "기본(설명서 방식)",
+   "kor": "미♭6",
+   "pitch": "E♭6",
+   "midi": 87,
+   "lh1": "open",
+   "closed": [
+    "lh2",
+    "lh3",
+    "rh2",
+    "rh3",
+    "lowB"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "검지만 다름",
+   "wfg": "검지만 다름",
+   "file": "check/Eb6_manual"
+  },
+  {
+   "id": "Eb6_alt1_manual",
+   "note": "Eb6",
+   "kind": "variant",
+   "name": "솔♯ 키와 도 키(설명서 방식)",
+   "kor": "미♭6",
+   "pitch": "E♭6",
+   "midi": 87,
+   "lh1": "open",
+   "closed": [
+    "lh2",
+    "lh3",
+    "gsL",
+    "lowC"
+   ],
+   "optional": [],
+   "status": "manual_only",
+   "manual": "같음",
+   "web": "검지만 다름",
+   "wfg": "검지만 다름",
+   "file": "check/Eb6_alt1_manual"
+  }
+ ]
+}
